@@ -1,0 +1,85 @@
+@import url(https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background: linear-gradient(135deg, #f5e0ee, #d5aecb);
+    font-family: 'Geist Pixel', sans-serif;
+    color: #4a4a4a;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+   display: flex;
+   flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.img {
+    width: auto;
+    height: 28rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease-in-out;
+}
+    
+.img:hover {
+    transform: scale(1.03);
+}
+
+.tittle {
+    font-size: 3.6rem;
+    font-weight: 600;
+    color: hotpink;
+    margin-bottom: 1rem;
+}
+
+.button {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.bnt {
+    padding: 1.6rem 3rem;
+    border: none;
+    font-size: 1.6rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 3px 8px rgba(0,0,0,1);
+    &:hover {
+     transform: translateY(-2px);
+    }
+}
+.bnt-yes {
+    background: rgb(49, 229, 67);
+    color: white;
+}
+
+.bnt-no {
+    background: rgb(229, 49, 49);
+    color: white;
+    transition: background 0.3s, transform 0.2s;
+}
+.hidden {
+    display: none;
+}
